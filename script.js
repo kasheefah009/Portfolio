@@ -1,7 +1,8 @@
-   const btn = document.getElementById('menu-toggle');
-  const menu = document.getElementById('harmbuger');
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
 
-  btn.addEventListener('click', function() {
-    console.log("Button clicked!"); // Look in your browser console (F12)
-    menu.classList.toggle('show-me');
-  });
+menuToggle.addEventListener("click", () => {
+
+navLinks.classList.toggle("active");
+
+});
